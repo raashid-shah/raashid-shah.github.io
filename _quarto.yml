@@ -1,0 +1,23 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "R"
+  site-url: "X"
+  navbar:
+    left:
+      - text: Home
+        href: index.qmd
+      - text: Projects
+        href: projects.qmd
+      - text: Playground
+        href: playground.qmd
+      - text: About
+        href: about.qmd
+
+format:
+  html:
+    theme: flatly
+    css: styles.css
+    toc: false
